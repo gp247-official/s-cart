@@ -44,6 +44,18 @@ class InstalledSiteTest extends ProductTestCase
         $this->get(route('admin.login'))->assertOk();
     }
 
+    /**
+     * A web server answers with a real public/robots.txt before asking the application, so
+     * the file would hide the rules written on the SEO screen.
+     *
+     * @aidlc-story US-SEO-004
+     */
+    public function test_no_static_robots_file_hides_the_rules_written_in_the_admin(): void
+    {
+        $this->assertFileDoesNotExist(public_path('robots.txt'));
+        $this->get('/robots.txt')->assertOk()->assertSee('Sitemap:', false);
+    }
+
     public function test_the_health_check_reports_no_failure(): void
     {
         $this->assertSame(0, Artisan::call('gp247:doctor', ['--json' => true]));
