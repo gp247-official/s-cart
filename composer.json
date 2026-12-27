@@ -13,9 +13,9 @@
     ],
     "require": {
         "php": "^8.3",
-        "gp247/core": "^3.23.3",
-        "gp247/front": "^3.16.2",
-        "gp247/shop": "^3.17.7",
+        "gp247/core": "^3.25.0",
+        "gp247/front": "^3.17.0",
+        "gp247/shop": "^3.18.0",
         "gp247/mcp": "^2.2.0",
         "laravel/framework": "^13.8",
         "league/flysystem-sftp-v3": "^3.29",
