@@ -46,7 +46,7 @@ This guide sets up S-Cart with Docker from scratch, for anyone who wants to try 
 | Service | Role | Image |
 |---|---|---|
 | `app` | PHP-FPM running Laravel | built from `docker/php` |
-| `webserver` | Nginx, serves `public/`, forwards `.php` to `app` | `nginx:stable-alpine` |
+| `webserver` | Nginx, serves `public/`, sends only `index.php` to `app` | `nginx:stable-alpine` |
 | `queue` | `php artisan queue:work` (e-mail, background jobs) | shares the `app` image |
 | `scheduler` | `php artisan schedule:work` — runs scheduled tasks on every minute | shares the `app` image |
 | `mysql-local` | MySQL 8.4 (optional, enabled with `COMPOSE_PROFILES=db-local`) | `mysql:8.4` |

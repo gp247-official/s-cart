@@ -46,7 +46,7 @@ Tài liệu này hướng dẫn dựng S-Cart bằng Docker từ đầu, dành c
 | Service | Vai trò | Image |
 |---|---|---|
 | `app` | PHP-FPM chạy Laravel | build từ `docker/php` |
-| `webserver` | Nginx, phục vụ `public/`, chuyển `.php` sang `app` | `nginx:stable-alpine` |
+| `webserver` | Nginx, phục vụ `public/`, chỉ chuyển `index.php` sang `app` | `nginx:stable-alpine` |
 | `queue` | `php artisan queue:work` (email, job nền) | dùng chung image `app` |
 | `scheduler` | `php artisan schedule:work` — chạy tác vụ đã lên lịch đúng từng phút | dùng chung image `app` |
 | `mysql-local` | MySQL 8.4 (tùy chọn, bật bằng `COMPOSE_PROFILES=db-local`) | `mysql:8.4` |

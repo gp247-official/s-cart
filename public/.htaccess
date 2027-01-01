@@ -5,8 +5,8 @@
 
     RewriteEngine On
 
-    # Uploaded files are never run...
-    RewriteRule ^storage/.*\.(?:php\d*|phtml|pht|phps|phar)(?:[./]|$) - [F,L,NC]
+    # Uploaded files and the static files of extensions are never run...
+    RewriteRule ^(?:storage|GP247|vendor)/.*\.(?:php\d*|phtml|pht|phps|phar)(?:[./]|$) - [F,L,NC]
 
     # Handle Authorization Header
     RewriteCond %{HTTP:Authorization} .
