@@ -216,7 +216,7 @@ docker compose -f docker-compose.prod.yml run --rm node   # build CSS/JS
 2. Download the new code:
 
    ```bash
-   composer update gp247/core gp247/front gp247/shop gp247/mcp
+   composer update gp247/core gp247/front gp247/shop gp247/mcp -W
    ```
 
    Site installed before S-Cart 3.5 (no MCP server yet): run `composer require gp247/mcp -W` once.

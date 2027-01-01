@@ -216,7 +216,7 @@ docker compose -f docker-compose.prod.yml run --rm node   # build CSS/JS
 2. 新しいソースコードを取得します：
 
    ```bash
-   composer update gp247/core gp247/front gp247/shop gp247/mcp
+   composer update gp247/core gp247/front gp247/shop gp247/mcp -W
    ```
 
    S-Cart 3.5 より前にインストールしたサイト（MCP サーバーがまだない場合）：`composer require gp247/mcp -W` を 1 回だけ実行します。
